@@ -1,0 +1,39 @@
+/* .flex-parent{
+    display: flex;
+    grid-template-columns: auto auto;
+    gap:10px;
+    flex-wrap: wrap;
+    /*justify-content: space-around;
+
+    flex-direction: row;
+}
+
+.parent div{
+    background-color: gray;
+    padding:10px;
+} */
+ .flex-parent{
+    display: flex;
+    justify-content: space-between;
+    gap:10px;
+ }
+ .top{
+    background-color: #C5A461;
+    padding:10px;
+    color:#fff;
+
+ }
+ body{
+    margin:0px;
+    padding: 0px;
+ }
+ .border-right{
+    border-right: solid 1px white;
+ }
+ .hero{
+    background-image: url("../images/line-shape.svg");
+    height: 400px;
+ }
+ .hero-content{
+    margin-top:120px;
+ }
